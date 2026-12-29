@@ -4,6 +4,12 @@
 
 [![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) [![DOI](https://zenodo.org/badge/1031042524.svg)](https://doi.org/10.5281/zenodo.19673163)
 
+> A curated list of awesome tools, guides, open-source libraries, and educational resources for Amazon Web Services (AWS).
+
+Amazon Web Services is a comprehensive cloud computing platform offering services from computing power to storage, AI, analytics, and DevOps. This list is for developers, system administrators, DevOps engineers, and learners building on AWS.
+
+_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
+
 ## Table of Contents
 
 - [Official Resources](#official-resources)
@@ -22,12 +28,6 @@
 - [Related Awesome Lists](#related-awesome-lists)
 - [Contribute](#contribute)
 - [License](#license)
-
-> A curated list of awesome tools, guides, open-source libraries, and educational resources for Amazon Web Services (AWS).
-
-Amazon Web Services is a comprehensive cloud computing platform offering services from computing power to storage, AI, analytics, and DevOps. This list is for developers, system administrators, DevOps engineers, and learners building on AWS.
-
-_Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
 ## Official Resources
 
