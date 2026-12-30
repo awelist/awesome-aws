@@ -122,11 +122,11 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## Related Awesome Lists
 
-- **[Awesome Cloud Native](https://github.com/awelist/awesome-cloud-native)**
-- **[Awesome DevOps](https://github.com/awelist/awesome-devops)**
-- **[Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes)**
-- **[Awesome Terraform](https://github.com/awelist/awesome-terraform)**
-- **[Awesome Serverless](https://github.com/awelist/awesome-serverless)**
+- [Awesome Cloud Native](https://github.com/awelist/awesome-cloud-native)
+- [Awesome DevOps](https://github.com/awelist/awesome-devops)
+- [Awesome Kubernetes](https://github.com/awelist/awesome-kubernetes)
+- [Awesome Terraform](https://github.com/awelist/awesome-terraform)
+- [Awesome Serverless](https://github.com/awelist/awesome-serverless)
 
 ## Contribute
 
